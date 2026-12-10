@@ -7,7 +7,7 @@ The current version (2.4a) leans towards colour liberties to improve immersion. 
 Porting of EA's colour accessibility shader is planned in the future.
 
 Before
-(ffxiv_dx11 2026-effectoff.png)
+!(ffxiv_dx11 2026-effectoff.png)
 
 With this reshade pack enabled
-(ffxiv_dx11 2026-effecton.png)
+!(ffxiv_dx11 2026-effecton.png)
