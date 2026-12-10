@@ -2,4 +2,6 @@ For proper use, disable anti-aliasing in game (due to use of overriding AA shade
 
 Have in game gamma correction as low as possible for your display type (IPS/VA/OLED), preferably 0.
 
-Known issues: cloud effects are distorted (appearance of pop-in texture). this is an issue with how ffxiv renders the effect using layered textures to fake cloud volume.
+The current version (2.4a) leans towards colour liberties to improve immersion. Usability in all pve/pvp content is the intended goal.
+
+Porting of EA's colour accessibility shader is planned in the future.
