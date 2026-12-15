@@ -2,7 +2,7 @@ For proper use, disable anti-aliasing in game (due to use of overriding AA shade
 
 Have in game gamma correction as low as possible for your display type (IPS/VA/OLED), preferably 0.
 
-The current version (2.4a) leans towards colour liberties to improve immersion. Usability in all pve/pvp content is the intended goal.
+The current version (2.4a) leans towards colour liberties to improve immersion. Usability in all pve/pvp content is the intended goal. It is made to have low resource demands, however certain zones (Living Memory) will result in frame rate impact (60 to 47 fps on a 3050@1080)
 
 Porting of EA's colour accessibility shader is planned in the future.
 
