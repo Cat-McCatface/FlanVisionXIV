@@ -7,7 +7,7 @@ The current version (2.4a) leans towards colour liberties to improve immersion. 
 Porting of EA's colour accessibility shader is planned in the future.
 
 Before
-![Effects off](https://github.com/Cat-McCatface/FlanVisionXIV/blob/9122dcb0d9edfbe62a7cd52efea9c2644a3affa2/ffxiv_dx11%202026-effectoff.png)
+![Effects off](https://github.com/Cat-McCatface/FlanVisionXIV/blob/d061b0a44a6c6fcc3c1326213e58318631da090c/ffxiv_dx11%202026-effectoff.png)
 
 With this reshade pack enabled
-![Effects on](https://github.com/Cat-McCatface/FlanVisionXIV/blob/9122dcb0d9edfbe62a7cd52efea9c2644a3affa2/ffxiv_dx11%202026-effecton.png)
+![Effects on](https://github.com/Cat-McCatface/FlanVisionXIV/blob/d061b0a44a6c6fcc3c1326213e58318631da090c/ffxiv_dx11%202026-effecton.png)
